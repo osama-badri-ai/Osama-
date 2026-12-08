@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OSAMA AI</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#080d1b;
+ color:white;
+ text-align:center;
+}
+header{padding:25px;color:#55d9ff;font-size:27px;font-weight:bold}
+main{padding:55px 18px}
+h1{font-size:42px}
+h1 span{color:#55d9ff}
+p{color:#b9c6d9;line-height:1.7}
+.box{
+ max-width:600px;margin:30px auto;
+ padding:22px;background:#121d32;
+ border:1px solid #263d5d;border-radius:18px;
+}
+input{
+ width:100%;padding:15px;border-radius:10px;
+ border:0;margin:10px 0;font-size:16px;
+}
+button{
+ background:#16bce8;color:#06101d;
+ border:0;padding:14px 25px;
+ border-radius:10px;font-weight:bold;
+}
+footer{padding:30px;color:#8193aa}
+</style>
+</head>
+<body>
+<header>OSAMA AI</header>
+<main>
+<h1>Welcome to <span>OSAMA AI</span></h1>
+<p>Think Smarter. Create More. Build the Future.</p>
+<div class="box">
+<h2>Your AI Workspace</h2>
+<p>Ask questions, explore ideas and discover AI technology.</p>
+<input id="question" placeholder="Write your question here...">
+<button onclick="ask()">Start Exploring</button>
+<p id="answer"></p>
+</div>
+</main>
+<footer>© 2026 OSAMA AI | Built by Osama Badri Ali Muhammed Alsultan</footer>
+<script>
+function ask(){
+ document.getElementById("answer").textContent =
+ "Welcome to OSAMA AI! AI connection is coming soon.";
+}
+</script>
+</body>
+</html>
